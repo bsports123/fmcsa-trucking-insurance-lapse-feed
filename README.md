@@ -6,6 +6,8 @@ This repository holds the free, anonymized 25-row sample and the methodology beh
 
 ![Desk Zero FMCSA insurance-lapse feed preview](assets/trucking-feed-preview.png)
 
+**Interactive sample explorer (both feeds, searchable and sortable):** [https://bsports123.github.io/desk-zero-data/#fmcsa](https://bsports123.github.io/desk-zero-data/#fmcsa)
+
 ## Verified counts, as of Dec 26, 2026
 
 | Window | Carriers suspended for insurance cancellation | Still inactive | With phone | With email | With last liability insurer |
@@ -73,6 +75,7 @@ The daily subscriber CSVs use these 22 columns:
 
 ## Get the daily files
 
+- Interactive sample explorer: [https://bsports123.github.io/desk-zero-data/#fmcsa](https://bsports123.github.io/desk-zero-data/#fmcsa)
 - Daily CSV subscription (Whop, $29/week or $89/month): [Desk Zero trucking insurance-lapse feed](https://whop.com/desk-zero/trucking-insurance-lapse-feed/)
 - Pay-per-request API (x402): [https://token-safety.apps.grok.bot/api/v1/trucking-lapses](https://token-safety.apps.grok.bot/api/v1/trucking-lapses)
 
